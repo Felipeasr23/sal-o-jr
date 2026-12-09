@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Configurações do documento -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Salão JR | Painel Administrativo</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Ícones Phosphor -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+
+  <body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+      <div class="cabecalho-container">
+        <img
+          src="/frontend/Imagens/logo-salao.png"
+          alt="Logo do Salão JR"
+          class="logo"
+        />
+
+        <div class="cabecalho-identificacao">
+          <i class="ph ph-shield-check"></i>
+          <span>Painel Administrativo</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo-principal">
+      <div class="login-container">
+        <!-- Apresentação do painel -->
+        <section class="apresentacao">
+          <img
+            src="/frontend/Imagens/logo-salao.png"
+            alt="Salão JR"
+            class="logo-principal"
+          />
+
+          <h1>Painel <span>Administrativo</span></h1>
+
+          <p class="apresentacao-descricao">
+            Acesse o sistema para gerenciar os agendamentos do salão.
+          </p>
+
+          <!-- Funcionalidades -->
+          <div class="funcionalidades">
+            <div class="funcionalidade">
+              <i class="ph ph-calendar-check"></i>
+              <h3>Gerencie<br />Agendamentos</h3>
+            </div>
+
+            <div class="funcionalidade">
+              <i class="ph ph-chart-line-up"></i>
+              <h3>Acompanhe<br />a Agenda</h3>
+            </div>
+
+            <div class="funcionalidade">
+              <i class="ph ph-gear-six"></i>
+              <h3>Controle o<br />seu Negócio</h3>
+            </div>
+          </div>
+        </section>
+
+        <!-- Formulário de login -->
+        <section class="login-card">
+          <div class="login-icone">
+            <i class="ph ph-shield-check"></i>
+          </div>
+
+          <h2>Login do Administrador</h2>
+
+          <p class="login-descricao">
+            Informe suas credenciais para acessar o painel.
+          </p>
+
+          <form id="form-login">
+            <!-- Campo de usuário -->
+            <div class="campo-container">
+              <i class="ph ph-user campo-icone"></i>
+
+              <input
+                type="text"
+                name="usuario"
+                id="usuario"
+                placeholder="Usuário"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <!-- Campo de senha -->
+            <div class="campo-container">
+              <i class="ph ph-lock-key campo-icone"></i>
+
+              <input
+                type="password"
+                name="senha"
+                id="senha"
+                placeholder="Senha"
+                autocomplete="current-password"
+                required
+              />
+
+              <button
+                type="button"
+                class="botao-visualizar-senha"
+                id="visualizar-senha"
+                aria-label="Mostrar senha"
+                aria-pressed="false"
+              >
+                <i class="ph ph-eye-slash"></i>
+              </button>
+            </div>
+
+            <!-- Botão de acesso -->
+            <button type="submit" id="botao-login" class="botao-login">
+              <i class="ph ph-sign-in"></i>
+              Entrar
+            </button>
+
+            <!-- Mensagem de retorno do login -->
+            <div
+              id="mensagem-login"
+              class="mensagem-login"
+              role="alert"
+              aria-live="polite"
+            ></div>
+
+            <!-- Aviso de segurança -->
+            <div class="aviso-seguranca">
+              <i class="ph ph-lock-key"></i>
+              <p>Acesso restrito apenas para administradores.</p>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+      <p>Salão <span>JR</span> | Seu estilo, nossa tradição.</p>
+
+      <p class="rodape-direitos">
+        © 2026 Salão JR. Todos os direitos reservados.
+      </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="admin.js"></script>
+  </body>
+</html>

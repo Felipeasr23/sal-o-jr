@@ -1,0 +1,426 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   GOOGLE FONTS
+========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap");
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #fafafa;
+}
+
+/* =========================================
+   CABEÇALHO E NAVEGAÇÃO
+========================================= */
+
+html {
+  overflow-y: scroll;
+}
+
+#topo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90px;
+  gap: 80px;
+  font-size: 20px;
+  color: #333;
+  background-color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+#topo a {
+  color: #333;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  position: relative;
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+#topo a:hover {
+  color: #bc922c;
+  transform: translateY(-2px);
+}
+
+#topo #contact {
+  color: black;
+  height: 50px;
+  width: 170px;
+  background-color: #bc922c;
+  border-radius: 8px;
+  font-weight: 600;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+#topo #contact:hover {
+  color: black;
+  background-color: #d4a537;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(188, 146, 44, 0.4);
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+#logo1 {
+  margin-right: 70px;
+  align-items: center;
+}
+
+#logo2 {
+  width: 70px;
+  height: 70px;
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+#container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1400px;
+}
+
+#juntos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 45px;
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  margin: 25px 0 30px;
+}
+
+#juntos p {
+  width: 490px;
+  max-width: 90%;
+  text-align: center;
+}
+
+/* =========================================
+   ÁREA DOS CARDS
+========================================= */
+
+#cardArea {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* =========================================
+   CARD DO BARBEIRO
+========================================= */
+
+#card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: #f4eedc;
+  width: 250px;
+  height: 360px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* =========================================
+   TÍTULO DO CARD
+========================================= */
+
+#titulo {
+  padding: 25px 20px 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+#card h2 {
+  margin-bottom: 5px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#card p {
+  color: #7d7b76;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+}
+
+/* =========================================
+   WHATSAPP
+========================================= */
+
+.social-icon.whatsapp {
+  color: #666666;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.social-icon.whatsapp:hover {
+  color: #25d366;
+}
+
+/* =========================================
+   FOTO DO BARBEIRO
+========================================= */
+
+#imgArea {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+#imgArea img {
+  display: block;
+  width: 200px;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  transition: transform 0.35s ease;
+  transform-origin: center bottom;
+}
+
+#card:hover #imgArea img {
+  transform: scale(1.08);
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+/* TABLETS E NOTEBOOKS MENORES */
+
+@media (max-width: 1024px) {
+  #topo {
+    height: auto;
+    min-height: 90px;
+    padding: 15px 25px;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  #logo1 {
+    margin-right: 15px;
+  }
+
+  #topo a {
+    font-size: 16px;
+  }
+
+  #topo #contact {
+    width: 140px;
+    height: 45px;
+  }
+
+  #container {
+    padding: 0 30px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  #juntos p {
+    width: 100%;
+    max-width: 600px;
+    line-height: 1.6;
+  }
+
+  #cardArea {
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 767px) {
+  #topo {
+    padding: 15px 18px;
+    gap: 18px 22px;
+  }
+
+  #logo1 {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  #logo2 {
+    width: 60px;
+    height: 60px;
+  }
+
+  #topo a {
+    font-size: 14px;
+  }
+
+  #topo #contact {
+    width: 115px;
+    height: 40px;
+  }
+
+  #container {
+    padding: 0 20px;
+  }
+
+  h1 {
+    font-size: 36px;
+    margin: 25px 0;
+    text-align: center;
+  }
+
+  #juntos p {
+    max-width: 500px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  #cardArea {
+    margin-top: 35px;
+    gap: 20px;
+  }
+
+  #card {
+    width: 250px;
+    max-width: 100%;
+  }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+  #topo {
+    gap: 15px 18px;
+    padding: 15px 12px;
+  }
+
+  #topo a {
+    font-size: 13px;
+  }
+
+  #topo #contact {
+    width: 100px;
+    height: 38px;
+  }
+
+  #container {
+    padding: 0 16px;
+  }
+
+  h1 {
+    font-size: 30px;
+    margin: 20px 0;
+  }
+
+  #juntos p {
+    font-size: 14px;
+  }
+
+  #cardArea {
+    margin-top: 30px;
+    gap: 20px;
+  }
+
+  #card {
+    width: 240px;
+    height: 350px;
+  }
+
+  #titulo {
+    padding: 22px 18px 0 25px;
+  }
+
+  #card h2 {
+    font-size: 17px;
+  }
+
+  #card p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   ANIMAÇÕES
+========================================= */
+
+#juntos h1,
+#juntos p,
+#card {
+  opacity: 0;
+  transform: translateY(35px);
+  animation: entradaSuave 0.7s ease-out forwards;
+}
+
+#juntos h1 {
+  animation-delay: 0.2s;
+}
+
+#juntos p {
+  animation-delay: 0.5s;
+}
+
+#card {
+  animation-delay: 0.8s;
+}
+
+@keyframes entradaSuave {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

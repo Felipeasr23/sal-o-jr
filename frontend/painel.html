@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Salão JR | Painel Administrativo</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italianno&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ÍCONES -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="painel.css" />
+  </head>
+
+  <body>
+    <!-- ========================================
+         BARRA LATERAL
+    ======================================== -->
+    <aside class="barra-lateral">
+      <div class="logo">
+        <img src="/frontend/Imagens/logo-salao.png" alt="Logo Salão JR" />
+        <h2>Salão <span>JR</span></h2>
+      </div>
+
+      <nav class="menu-lateral">
+        <a href="painel.html" class="item-menu ativo">
+          <i class="ph ph-house"></i>
+          <span>Painel</span>
+        </a>
+
+        <a href="agendamentos.html" class="item-menu">
+          <i class="ph ph-calendar-blank"></i>
+          <span>Agendamentos</span>
+        </a>
+
+        <a href="servicos.html" class="item-menu">
+          <i class="ph ph-scissors"></i>
+          <span>Serviços</span>
+        </a>
+
+        <a href="administradores.html" class="item-menu">
+          <i class="ph ph-users"></i>
+          <span>Administradores</span>
+        </a>
+      </nav>
+
+      <button class="botao-sair" id="botao-sair">
+        <i class="ph ph-sign-out"></i>
+        <span>Sair</span>
+      </button>
+
+      <div class="frase-lateral">
+        <p>Beleza, cuidado<br />e autoestima!</p>
+      </div>
+    </aside>
+
+    <!-- ========================================
+         CONTEÚDO PRINCIPAL
+    ======================================== -->
+    <main class="conteudo-principal">
+      <!-- CABEÇALHO -->
+      <header class="cabecalho">
+        <button class="botao-menu" aria-label="Abrir menu">
+          <i class="ph ph-list"></i>
+        </button>
+
+        <div class="cabecalho-identificacao">
+          <i class="ph ph-user-circle"></i>
+          <span id="nome-admin">Olá, admin!</span>
+        </div>
+      </header>
+
+      <!-- ========================================
+           ÁREA DO DASHBOARD
+      ======================================== -->
+      <section class="dashboard">
+        <!-- TÍTULO DA PÁGINA -->
+        <div class="titulo-pagina">
+          <h1>
+            <i class="ph ph-chart-bar"></i>
+            Painel Administrativo
+          </h1>
+
+          <p>Visão geral do salão</p>
+        </div>
+
+        <!-- INDICADORES -->
+        <section class="indicadores">
+          <article class="cartao-indicador">
+            <i class="ph ph-calendar-check"></i>
+
+            <div>
+              <strong id="total-agendamentos">0</strong>
+              <p>Agendamentos</p>
+            </div>
+          </article>
+
+          <article class="cartao-indicador">
+            <i class="ph ph-clock"></i>
+
+            <div>
+              <strong id="total-pendentes">0</strong>
+              <p>Pendentes</p>
+            </div>
+          </article>
+
+          <article class="cartao-indicador">
+            <i class="ph ph-check-circle"></i>
+
+            <div>
+              <strong id="total-confirmados">0</strong>
+              <p>Confirmados</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- PRÓXIMOS AGENDAMENTOS -->
+        <section class="secao-agendamentos">
+          <div class="cabecalho-secao">
+            <h2>
+              <i class="ph ph-calendar-blank"></i>
+              Próximos Agendamentos
+            </h2>
+
+            <a href="agendamentos.html" class="botao-ver-todos"> Ver todos </a>
+          </div>
+
+          <div class="tabela-container">
+            <table class="tabela-agendamentos">
+              <thead>
+                <tr>
+                  <th>Data e Hora</th>
+                  <th>Cliente</th>
+                  <th>Serviço</th>
+                  <th>Status</th>
+                  <th>Ações</th>
+                </tr>
+              </thead>
+
+              <tbody id="lista-agendamentos">
+                <!-- DADOS ILUSTRATIVOS -->
+                <tr>
+                  <td>26/04/2025 às 09:00</td>
+                  <td>Ana Silva</td>
+                  <td>Corte</td>
+                  <td>
+                    <span class="status confirmado">Confirmado</span>
+                  </td>
+                  <td>
+                    <button class="botao-acao" aria-label="Visualizar">
+                      <i class="ph ph-magnifying-glass"></i>
+                    </button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>26/04/2025 às 10:30</td>
+                  <td>Carlos Souza</td>
+                  <td>Barba</td>
+                  <td>
+                    <span class="status pendente">Pendente</span>
+                  </td>
+                  <td>
+                    <button class="botao-acao" aria-label="Visualizar">
+                      <i class="ph ph-magnifying-glass"></i>
+                    </button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>26/04/2025 às 14:00</td>
+                  <td>Mariana Santos</td>
+                  <td>Corte + Barba</td>
+                  <td>
+                    <span class="status confirmado">Confirmado</span>
+                  </td>
+                  <td>
+                    <button class="botao-acao" aria-label="Visualizar">
+                      <i class="ph ph-magnifying-glass"></i>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ========================================
+             ÁREA INFERIOR
+        ======================================== -->
+        <section class="area-inferior">
+          <!-- AÇÕES RÁPIDAS -->
+          <article class="cartao-inferior">
+            <h2>
+              <i class="ph ph-star"></i>
+              Ações Rápidas
+            </h2>
+
+            <div class="lista-acoes">
+              <a href="agendamentos.html" class="item-acao">
+                <i class="ph ph-calendar-plus"></i>
+                <span>Novo Agendamento</span>
+                <i class="ph ph-caret-right"></i>
+              </a>
+
+              <a href="servicos.html#novo-servico" class="item-acao">
+                <i class="ph ph-scissors"></i>
+                <span>Cadastrar Serviço</span>
+                <i class="ph ph-caret-right"></i>
+              </a>
+
+              <a href="administradores.html" class="item-acao">
+                <i class="ph ph-users"></i>
+                <span>Gerenciar Administradores</span>
+                <i class="ph ph-caret-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- RESUMO DO MÊS -->
+          <article class="cartao-inferior">
+            <h2>
+              <i class="ph ph-chart-bar"></i>
+              Resumo do Mês
+            </h2>
+
+            <div class="grafico">
+              <p id="periodo-grafico">Agendamentos do mês atual</p>
+
+              <div class="barras-grafico">
+                <!-- TOTAL DE AGENDAMENTOS -->
+                <div class="barra">
+                  <strong id="valor-total-grafico">0</strong>
+                  <span id="barra-total"></span>
+                  <p>Agendamentos</p>
+                </div>
+
+                <!-- AGENDAMENTOS CONFIRMADOS -->
+                <div class="barra">
+                  <strong id="valor-confirmados-grafico">0</strong>
+                  <span id="barra-confirmados"></span>
+                  <p>Confirmados</p>
+                </div>
+
+                <!-- AGENDAMENTOS CANCELADOS -->
+                <div class="barra">
+                  <strong id="valor-cancelados-grafico">0</strong>
+                  <span id="barra-cancelados"></span>
+                  <p>Cancelados</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <!-- ========================================
+         MODAL DE DETALHES DO AGENDAMENTO
+    ======================================== -->
+    <div id="modal-agendamento" class="modal">
+      <div class="modal-conteudo">
+        <div class="modal-cabecalho">
+          <h2>Detalhes do agendamento</h2>
+
+          <button id="fechar-modal" class="fechar-modal">&times;</button>
+        </div>
+
+        <div class="modal-corpo">
+          <div class="detalhe-item">
+            <span>Cliente</span>
+            <strong id="detalhe-nome">-</strong>
+          </div>
+
+          <div class="detalhe-item">
+            <span>Telefone</span>
+            <strong id="detalhe-telefone">-</strong>
+          </div>
+
+          <div class="detalhe-item">
+            <span>Serviço</span>
+            <strong id="detalhe-servico">-</strong>
+          </div>
+
+          <div class="detalhe-item">
+            <span>Data e horário</span>
+            <strong id="detalhe-data">-</strong>
+          </div>
+
+          <div class="detalhe-item">
+            <span>Status</span>
+            <strong id="detalhe-status">-</strong>
+          </div>
+
+          <div class="detalhe-item">
+            <span>Observações</span>
+            <strong id="detalhe-observacoes">-</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================
+         MODAL DE NOVO AGENDAMENTO
+    ======================================== -->
+    <div id="modal-novo-agendamento" class="modal">
+      <div class="modal-conteudo">
+        <div class="modal-cabecalho">
+          <h2>Novo Agendamento</h2>
+
+          <button
+            type="button"
+            id="fechar-modal-novo"
+            class="fechar-modal"
+            aria-label="Fechar modal"
+          >
+            &times;
+          </button>
+        </div>
+
+        <form id="form-novo-agendamento">
+          <div class="modal-corpo">
+            <!-- NOME -->
+            <div class="campo-formulario">
+              <label for="novo-nome">Nome do cliente</label>
+              <input
+                type="text"
+                id="novo-nome"
+                name="nome"
+                placeholder="Digite o nome do cliente"
+                required
+              />
+            </div>
+
+            <!-- TELEFONE -->
+            <div class="campo-formulario">
+              <label for="novo-telefone">Telefone</label>
+              <input
+                type="tel"
+                id="novo-telefone"
+                name="telefone"
+                placeholder="(31) 99999-9999"
+                required
+              />
+            </div>
+
+            <!-- SERVIÇO -->
+            <div class="campo-formulario">
+              <label for="novo-servico">Serviço</label>
+              <select id="novo-servico" name="servico" required>
+                <option value="">Carregando serviços...</option>
+              </select>
+            </div>
+
+            <!-- DATA E HORÁRIO -->
+            <div class="campos-linha">
+              <div class="campo-formulario">
+                <label for="novo-data">Data</label>
+                <input type="date" id="novo-data" name="data" required />
+              </div>
+
+              <div class="campo-formulario">
+                <label for="novo-horario">Horário</label>
+                <select id="novo-horario" name="horario" required>
+                  <option value="">Selecione um horário</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- OBSERVAÇÕES -->
+            <div class="campo-formulario">
+              <label for="novo-observacoes">Observações</label>
+              <textarea
+                id="novo-observacoes"
+                name="observacoes"
+                placeholder="Informações adicionais (opcional)"
+                rows="3"
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- BOTÕES -->
+          <div class="modal-acoes">
+            <button
+              type="button"
+              id="cancelar-novo-agendamento"
+              class="botao-cancelar-modal"
+            >
+              Cancelar
+            </button>
+
+            <button type="submit" class="botao-salvar-agendamento">
+              <i class="ph ph-check"></i>
+              Cadastrar Agendamento
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- SCRIPT DE AUTENTICAÇÃO -->
+    <script src="painel.js"></script>
+  </body>
+</html>

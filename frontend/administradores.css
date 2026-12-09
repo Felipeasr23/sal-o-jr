@@ -1,0 +1,324 @@
+/* ========================================
+   1. SEÇÃO DE ADMINISTRADORES
+======================================== */
+
+.secao-administradores {
+  background-color: var(--cor-branco);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.cabecalho-administradores {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.cabecalho-administradores h2 {
+  font-family: var(--fonte-destaque);
+  font-size: 22px;
+  color: var(--cor-preta);
+  margin-bottom: 6px;
+}
+
+.cabecalho-administradores p {
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* BOTÃO NOVO ADMINISTRADOR */
+
+#botao-novo-administrador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 7px;
+  background-color: var(--cor-dourada);
+  color: var(--cor-preta);
+  font-family: var(--fonte-principal);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+#botao-novo-administrador:hover {
+  background-color: var(--cor-dourada-hover);
+  transform: translateY(-1px);
+}
+
+#botao-novo-administrador i {
+  font-size: 18px;
+}
+
+/* ========================================
+   2. LISTA DE ADMINISTRADORES
+======================================== */
+
+.lista-administradores {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mensagem-carregamento,
+.mensagem-vazia,
+.mensagem-erro {
+  padding: 30px 15px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.mensagem-carregamento,
+.mensagem-vazia {
+  color: var(--cor-texto-secundario);
+  background-color: var(--cor-fundo);
+}
+
+.mensagem-erro {
+  color: #a52a2a;
+  background-color: #fff1f1;
+}
+
+/* CARD INDIVIDUAL */
+
+.card-administrador {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 9px;
+  background-color: var(--cor-branco);
+  transition: 0.2s;
+}
+
+.card-administrador:hover {
+  border-color: var(--cor-dourada);
+}
+
+/* IDENTIFICAÇÃO DO ADMINISTRADOR */
+
+.identificacao-administrador {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.icone-administrador {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #f4ead2;
+  color: var(--cor-dourada);
+  font-size: 23px;
+}
+
+.info-administrador {
+  min-width: 0;
+}
+
+.info-administrador h3 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--cor-preta);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.info-administrador p {
+  color: var(--cor-texto-secundario);
+  font-size: 12px;
+}
+
+/* IDENTIFICAÇÃO DO ADMINISTRADOR LOGADO */
+
+.selo-voce {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background-color: #f4ead2;
+  color: #8a6718;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* ========================================
+   3. AÇÕES DOS ADMINISTRADORES
+======================================== */
+
+.acoes-administrador {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.botao-editar-administrador,
+.botao-excluir-administrador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-family: var(--fonte-principal);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* BOTÃO EDITAR */
+
+.botao-editar-administrador {
+  border: 1px solid var(--cor-dourada);
+  background-color: transparent;
+  color: #92701e;
+}
+
+.botao-editar-administrador:hover {
+  background-color: #f8f0df;
+}
+
+/* BOTÃO EXCLUIR */
+
+.botao-excluir-administrador {
+  border: 1px solid #e8caca;
+  background-color: transparent;
+  color: #b43c3c;
+}
+
+.botao-excluir-administrador:hover {
+  background-color: #fff0f0;
+  border-color: #d99b9b;
+}
+
+.acoes-administrador i {
+  font-size: 16px;
+}
+
+/* ========================================
+   4. MODAL DE ADMINISTRADORES
+======================================== */
+
+#modal-administrador .modal-conteudo {
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* CORPO DO FORMULÁRIO */
+
+#form-administrador .modal-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* CAMPOS DO FORMULÁRIO */
+
+#form-administrador .campo-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+#form-administrador .campo-formulario label {
+  color: var(--cor-texto);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#form-administrador .campo-formulario input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  outline: none;
+  font-family: var(--fonte-principal);
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+#form-administrador .campo-formulario input:focus {
+  border-color: var(--cor-dourada);
+  box-shadow: 0 0 0 2px rgba(188, 146, 44, 0.12);
+}
+
+#form-administrador .campo-formulario small {
+  color: var(--cor-texto-secundario);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ========================================
+   5. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 750px) {
+  .cabecalho-administradores {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #botao-novo-administrador {
+    width: 100%;
+  }
+
+  .card-administrador {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .acoes-administrador {
+    width: 100%;
+  }
+
+  .acoes-administrador button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .secao-administradores {
+    padding: 17px;
+  }
+
+  .card-administrador {
+    padding: 16px;
+  }
+
+  #modal-administrador .modal-conteudo {
+    padding: 20px;
+  }
+
+  .acoes-administrador {
+    flex-direction: column;
+  }
+
+  .acoes-administrador button {
+    width: 100%;
+  }
+}

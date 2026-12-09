@@ -1,0 +1,556 @@
+/* ========================================
+   1. VARIÁVEIS E CONFIGURAÇÕES GERAIS
+======================================== */
+
+:root {
+  --cor-dourada: #bc922c;
+  --cor-dourada-hover: #d4a537;
+  --cor-dourada-clara: #e6c36c;
+
+  --cor-texto: #222222;
+  --cor-texto-secundario: #555555;
+
+  --cor-fundo: #fafafa;
+  --cor-branco: #ffffff;
+  --cor-borda: #d8d8d8;
+
+  --fonte-principal: "Montserrat", sans-serif;
+  --fonte-destaque: "Chakra Petch", sans-serif;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Configurações do documento */
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+}
+
+/* ========================================
+   2. CABEÇALHO
+======================================== */
+
+.cabecalho {
+  width: 100%;
+  height: 90px;
+
+  background-color: var(--cor-branco);
+  border-bottom: 3px solid var(--cor-dourada);
+}
+
+.cabecalho-container {
+  width: min(1400px, 90%);
+  height: 100%;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.cabecalho-identificacao {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.cabecalho-identificacao i {
+  color: var(--cor-dourada);
+  font-size: 26px;
+}
+
+/* ========================================
+   3. CONTEÚDO PRINCIPAL
+======================================== */
+
+.conteudo-principal {
+  flex: 1;
+
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 45px 5%;
+}
+
+.login-container {
+  width: min(1200px, 100%);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+}
+
+/* ========================================
+   4. APRESENTAÇÃO DO PAINEL
+======================================== */
+
+.apresentacao {
+  flex: 1;
+  max-width: 520px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  gap: 18px;
+}
+
+.logo-principal {
+  width: 240px;
+  height: 240px;
+  object-fit: contain;
+}
+
+.apresentacao h1 {
+  font-family: var(--fonte-destaque);
+  font-size: clamp(30px, 3.2vw, 43px);
+  font-weight: 700;
+}
+
+.apresentacao h1 span {
+  color: var(--cor-dourada);
+}
+
+.apresentacao-descricao {
+  max-width: 390px;
+
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--cor-texto-secundario);
+}
+
+/* ========================================
+   5. FUNCIONALIDADES
+======================================== */
+
+.funcionalidades {
+  width: 100%;
+  margin-top: 20px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.funcionalidade {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  padding: 10px;
+  text-align: center;
+}
+
+.funcionalidade + .funcionalidade {
+  border-left: 1px solid var(--cor-dourada);
+}
+
+.funcionalidade i {
+  font-size: 36px;
+  color: var(--cor-dourada);
+}
+
+.funcionalidade h3 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ========================================
+   6. CARD DE LOGIN
+======================================== */
+
+.login-card {
+  width: 500px;
+  max-width: 100%;
+
+  padding: 38px 35px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+
+  background-color: var(--cor-branco);
+  border: 1.5px solid rgba(188, 146, 44, 0.55);
+  border-radius: 16px;
+
+  box-shadow:
+    0 12px 32px rgba(190, 140, 30, 0.15),
+    0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.login-icone {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background-color: rgba(188, 146, 44, 0.12);
+}
+
+.login-icone i {
+  font-size: 38px;
+  color: var(--cor-dourada);
+}
+
+.login-card h2 {
+  font-family: var(--fonte-destaque);
+  font-size: 27px;
+  text-align: center;
+}
+
+.login-descricao {
+  margin-bottom: 10px;
+
+  font-size: 15px;
+  color: var(--cor-texto-secundario);
+  text-align: center;
+}
+
+/* ========================================
+   7. FORMULÁRIO E CAMPOS
+======================================== */
+
+#form-login {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.campo-container {
+  position: relative;
+  width: 100%;
+  height: 58px;
+}
+
+.campo-container input {
+  width: 100%;
+  height: 100%;
+
+  padding: 0 50px;
+
+  font-family: var(--fonte-principal);
+  font-size: 15px;
+  color: var(--cor-texto);
+
+  background-color: var(--cor-branco);
+  border: 1px solid var(--cor-borda);
+  border-radius: 9px;
+
+  outline: none;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.campo-container input::placeholder {
+  color: #999999;
+}
+
+.campo-container input:focus {
+  border-color: var(--cor-dourada);
+  box-shadow: 0 0 0 3px rgba(188, 146, 44, 0.13);
+}
+
+.campo-icone {
+  position: absolute;
+  left: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-size: 23px;
+  color: var(--cor-dourada);
+}
+
+.botao-visualizar-senha {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+
+  color: var(--cor-texto-secundario);
+  cursor: pointer;
+}
+
+.botao-visualizar-senha i {
+  font-size: 21px;
+}
+
+.botao-visualizar-senha:hover {
+  color: var(--cor-dourada);
+}
+
+/* ========================================
+   8. BOTÃO DE LOGIN
+======================================== */
+
+.botao-login {
+  width: 100%;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  font-family: var(--fonte-principal);
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+
+  background-color: var(--cor-dourada);
+  border-radius: 9px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+.botao-login i {
+  font-size: 24px;
+}
+
+.botao-login:hover {
+  background-color: var(--cor-dourada-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(188, 146, 44, 0.25);
+}
+
+.botao-login:active {
+  transform: translateY(0);
+}
+
+/* ========================================
+   9. AVISO DE SEGURANÇA
+======================================== */
+
+.aviso-seguranca {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin-top: 5px;
+}
+
+.aviso-seguranca i {
+  font-size: 17px;
+  color: var(--cor-texto-secundario);
+}
+
+.aviso-seguranca p {
+  font-size: 12px;
+  color: var(--cor-texto-secundario);
+  text-align: center;
+}
+
+/* ========================================
+   10. MENSAGENS DO LOGIN
+======================================== */
+
+.mensagem-login {
+  display: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.mensagem-login.erro {
+  display: block;
+  color: #a52828;
+  background-color: #fceaea;
+  border: 1px solid #e8bcbc;
+}
+
+.mensagem-login.sucesso {
+  display: block;
+  color: #237344;
+  background-color: #e9f6ee;
+  border: 1px solid #b8dfc5;
+}
+
+/* ========================================
+   11. RODAPÉ
+======================================== */
+
+.rodape {
+  width: 100%;
+  min-height: 70px;
+  padding: 15px 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  color: var(--cor-branco);
+  background-color: #222222;
+  border-top: 3px solid var(--cor-dourada);
+}
+
+.rodape span {
+  color: var(--cor-dourada);
+  font-family: var(--fonte-destaque);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.rodape-direitos {
+  font-size: 12px;
+  color: #cccccc;
+}
+
+/* ========================================
+   12. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 950px) {
+  .login-container {
+    gap: 35px;
+  }
+
+  .logo-principal {
+    width: 190px;
+    height: 190px;
+  }
+
+  .apresentacao-descricao {
+    font-size: 16px;
+  }
+
+  .apresentacao h1 {
+    font-size: 32px;
+  }
+
+  .login-card {
+    padding: 30px 25px;
+  }
+
+  .funcionalidade h3 {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .cabecalho {
+    height: 75px;
+  }
+
+  .logo {
+    width: 65px;
+    height: 65px;
+  }
+
+  .cabecalho-identificacao {
+    font-size: 14px;
+  }
+
+  .conteudo-principal {
+    padding: 40px 5%;
+  }
+
+  .login-container {
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .apresentacao {
+    width: 100%;
+  }
+
+  .logo-principal {
+    width: 150px;
+    height: 150px;
+  }
+
+  .apresentacao h1 {
+    font-size: 30px;
+  }
+
+  .apresentacao-descricao {
+    font-size: 15px;
+  }
+
+  .funcionalidades {
+    margin-top: 5px;
+  }
+
+  .funcionalidade i {
+    font-size: 30px;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .rodape {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .login-card {
+    padding: 25px 18px;
+  }
+
+  .login-card h2 {
+    font-size: 23px;
+  }
+
+  .funcionalidade {
+    padding: 5px;
+  }
+
+  .funcionalidade h3 {
+    font-size: 11px;
+  }
+}

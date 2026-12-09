@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Configurações do documento -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salão JR | Seu estilo, nossa tradição</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos da página -->
+    <link rel="stylesheet" href="works.css" />
+  </head>
+
+  <body>
+    <!-- Cabeçalho e navegação -->
+    <div id="topo">
+      <div id="logo1">
+        <img
+          src="/frontend/Imagens/logo-salao.png"
+          alt="Logo do Salão JR"
+          id="logo2"
+        />
+      </div>
+
+      <a href="home.html">Início</a>
+      <a href="about.html">Sobre</a>
+      <a href="works.html">Galeria</a>
+      <a href="services.html">Serviços</a>
+      <a href="experts.html">Profissional</a>
+      <a href="agendamento.html" id="agendamento">Agendamento</a>
+      <a href="contact.html" id="contact">Contato</a>
+    </div>
+
+    <!-- Conteúdo principal da galeria -->
+    <div id="container">
+      <div id="juntos">
+        <!-- Título, descrição e controles do carrossel -->
+        <div id="text">
+          <div>
+            <h1>
+              CONHEÇA <br />
+              NOSSO TRABALHO
+            </h1>
+            <p>
+              Cada corte e acabamento recebe atenção aos detalhes. Confira
+              alguns dos trabalhos realizados no Salão JR.
+            </p>
+          </div>
+
+          <div class="carousel-controls">
+            <span id="carousel-counter">1 / 10</span>
+
+            <div>
+              <button id="prev-btn" aria-label="Foto anterior">&#8592;</button>
+
+              <button id="next-btn" aria-label="Próxima foto">&#8594;</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carrossel de imagens -->
+        <div class="carousel-viewport">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-1.png"
+                alt="Corte de cabelo masculino"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-2.png"
+                alt="Barba sendo aparada"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-3.png"
+                alt="Corte masculino na barbearia"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-4.png"
+                alt="Acabamento de cabelo"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-5.png"
+                alt="Estilo de cabelo masculino"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-6.png"
+                alt="Resultado de corte masculino"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-7.png"
+                alt="Resultado de corte masculino"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-8.png"
+                alt="Resultado de corte masculino"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-9.png"
+                alt="Resultado de corte masculino"
+              />
+            </div>
+
+            <div class="carousel-slide">
+              <img
+                src="/frontend/work/work-img-10.png"
+                alt="Resultado de corte masculino"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript da página -->
+    <script src="works.js"></script>
+  </body>
+</html>

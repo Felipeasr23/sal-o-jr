@@ -1,0 +1,729 @@
+/* =============== RESET =============== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap");
+
+/* =============== GERAL =============== */
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #fafafa;
+}
+
+/* =============== MENU =============== */
+
+#topo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90px;
+  gap: 80px;
+  font-size: 20px;
+  color: #333;
+  background-color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+#topo a {
+  color: #333;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  position: relative;
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+#topo a:hover {
+  color: #bc922c;
+  transform: translateY(-2px);
+}
+
+#topo #contact {
+  color: black;
+  height: 50px;
+  width: 170px;
+  background-color: #bc922c;
+  border-radius: 8px;
+  font-weight: 600;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+#topo #contact:hover {
+  color: black;
+  background-color: #d4a537;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(188, 146, 44, 0.4);
+}
+
+/* =============== LOGO =============== */
+
+#logo1 {
+  margin-right: 70px;
+  align-items: center;
+}
+
+#logo2 {
+  width: 70px;
+  height: 70px;
+}
+
+/* =============== CONTEÚDO =============== */
+
+/* =============== BANNER =============== */
+
+#banner-agendamento {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 260px;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+    url("home-bg.png") center 55% / cover no-repeat;
+}
+
+#banner-agendamento span {
+  margin-bottom: 8px;
+  color: #bc922c;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  font-family: "Chakra Petch", sans-serif;
+}
+
+#banner-agendamento h1 {
+  margin-bottom: 12px;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 58px;
+  font-weight: 700;
+}
+
+#banner-agendamento p {
+  max-width: 550px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* =============== CONTEÚDO PRINCIPAL =============== */
+
+#container {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 80px;
+
+  width: 90%;
+  max-width: 1180px;
+  margin: 48px auto;
+}
+
+/* =============== INFORMAÇÕES =============== */
+
+#informacoes {
+  padding-top: 15px;
+}
+
+#informacoes .subtitulo {
+  display: block;
+  margin-bottom: 12px;
+  color: #bc922c;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-family: "Chakra Petch", sans-serif;
+}
+
+#informacoes h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+  line-height: 1.3;
+  font-family: "Chakra Petch", sans-serif;
+}
+
+#informacoes .descricao {
+  margin-bottom: 35px;
+  color: #707582;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.beneficio {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.beneficio .icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #bc922c;
+  color: white;
+  font-size: 24px;
+}
+
+.beneficio h3 {
+  margin-bottom: 7px;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: "Chakra Petch", sans-serif;
+}
+
+.beneficio p {
+  color: #707582;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =============== FORMULÁRIO =============== */
+
+#formulario {
+  padding: 30px;
+  border: 1px solid #e8e8e8;
+  border-radius: 9px;
+  background-color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+#formulario h2 {
+  margin-bottom: 8px;
+  font-size: 26px;
+  font-family: "Chakra Petch", sans-serif;
+}
+
+#formulario .introducao {
+  margin-bottom: 22px;
+  color: #707582;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#form-agendamento {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 43px;
+  padding: 0 14px;
+  border: 1px solid #d9dce2;
+  border-radius: 8px;
+  background-color: white;
+  transition: border-color 0.2s ease;
+}
+
+.campo:focus-within {
+  border-color: #bc922c;
+}
+
+.campo > i {
+  color: #555b67;
+  font-size: 16px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #333;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+}
+
+.campo input,
+.campo select {
+  height: 41px;
+}
+
+.campo select {
+  cursor: pointer;
+}
+
+.campo textarea {
+  min-height: 85px;
+  padding: 12px 0;
+  resize: vertical;
+}
+
+.campo-observacoes {
+  min-height: 88px;
+  align-items: flex-start;
+}
+
+.campo-observacoes > i {
+  margin-top: 13px;
+}
+
+/* =============== BOTÃO =============== */
+
+#botao-agendar {
+  min-height: 46px;
+  margin-top: 2px;
+  border: none;
+  border-radius: 7px;
+  background-color: #bc922c;
+  color: black;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+#botao-agendar:hover {
+  background-color: #d4a537;
+  transform: translateY(-2px);
+}
+
+/* =============== RESPONSIVIDADE =============== */
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  /* MENU */
+
+  #topo {
+    height: auto;
+    min-height: 90px;
+    padding: 15px 25px;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  #logo1 {
+    margin-right: 15px;
+  }
+
+  #topo a {
+    font-size: 16px;
+  }
+
+  #topo #contact {
+    width: 140px;
+    height: 45px;
+  }
+
+  /* BANNER */
+
+  #banner-agendamento h1 {
+    font-size: 48px;
+  }
+
+  /* CONTEÚDO */
+
+  #container {
+    grid-template-columns: 1fr;
+    width: 85%;
+    max-width: 750px;
+    gap: 35px;
+    margin: 40px auto;
+  }
+
+  #informacoes {
+    padding-top: 0;
+  }
+
+  #informacoes h2 {
+    font-size: 28px;
+  }
+
+  #informacoes .descricao {
+    margin-bottom: 25px;
+  }
+
+  .beneficio {
+    margin-bottom: 22px;
+  }
+
+  /* FORMULÁRIO */
+
+  #formulario {
+    width: 100%;
+  }
+}
+
+/* CELULAR */
+
+@media (max-width: 767px) {
+  /* MENU */
+
+  #topo {
+    padding: 15px 18px;
+    gap: 18px 22px;
+  }
+
+  #logo1 {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  #logo2 {
+    width: 60px;
+    height: 60px;
+  }
+
+  #topo a {
+    font-size: 14px;
+  }
+
+  #topo #contact {
+    width: 115px;
+    height: 40px;
+  }
+
+  /* BANNER */
+
+  #banner-agendamento {
+    min-height: 230px;
+    padding: 35px 20px;
+  }
+
+  #banner-agendamento span {
+    font-size: 15px;
+  }
+
+  #banner-agendamento h1 {
+    font-size: 40px;
+  }
+
+  #banner-agendamento p {
+    font-size: 15px;
+  }
+
+  /* CONTEÚDO */
+
+  #container {
+    width: 90%;
+    gap: 30px;
+    margin: 30px auto;
+  }
+
+  #informacoes .subtitulo {
+    font-size: 14px;
+  }
+
+  #informacoes h2 {
+    font-size: 25px;
+  }
+
+  #informacoes .descricao {
+    font-size: 14px;
+  }
+
+  .beneficio {
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .beneficio .icone {
+    min-width: 48px;
+    height: 48px;
+    font-size: 21px;
+  }
+
+  .beneficio h3 {
+    font-size: 16px;
+  }
+
+  .beneficio p {
+    font-size: 12px;
+  }
+
+  /* FORMULÁRIO */
+
+  #formulario {
+    padding: 25px;
+  }
+
+  #formulario h2 {
+    font-size: 23px;
+  }
+
+  #formulario .introducao {
+    font-size: 13px;
+  }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+  /* MENU */
+
+  #topo {
+    gap: 15px 18px;
+    padding: 15px 12px;
+  }
+
+  #topo a {
+    font-size: 13px;
+  }
+
+  #topo #contact {
+    width: 100px;
+    height: 38px;
+  }
+
+  /* BANNER */
+
+  #banner-agendamento {
+    min-height: 210px;
+    padding: 30px 15px;
+  }
+
+  #banner-agendamento span {
+    font-size: 14px;
+    letter-spacing: 3px;
+  }
+
+  #banner-agendamento h1 {
+    font-size: 34px;
+  }
+
+  #banner-agendamento p {
+    font-size: 13px;
+  }
+
+  /* CONTEÚDO */
+
+  #container {
+    width: 92%;
+    gap: 25px;
+    margin: 25px auto;
+  }
+
+  #informacoes .subtitulo {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  #informacoes h2 {
+    font-size: 22px;
+  }
+
+  #informacoes .descricao {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .beneficio {
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .beneficio .icone {
+    min-width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+
+  .beneficio h3 {
+    font-size: 14px;
+  }
+
+  .beneficio p {
+    font-size: 12px;
+  }
+
+  /* FORMULÁRIO */
+
+  #formulario {
+    padding: 20px 16px;
+  }
+
+  #formulario h2 {
+    font-size: 21px;
+  }
+
+  #formulario .introducao {
+    font-size: 12px;
+  }
+
+  .campo {
+    gap: 10px;
+    padding: 0 10px;
+  }
+
+  .campo > i {
+    font-size: 14px;
+  }
+
+  .campo input,
+  .campo select,
+  .campo textarea {
+    font-size: 12px;
+  }
+
+  #botao-agendar {
+    font-size: 14px;
+  }
+
+  /* TOAST */
+
+  #toast {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  #toast-icone {
+    width: 35px;
+    height: 35px;
+  }
+
+  #toast-titulo {
+    font-size: 14px;
+  }
+
+  #toast-mensagem {
+    font-size: 12px;
+  }
+}
+
+/* =============== ANIMAÇÕES =============== */
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#banner-agendamento {
+  animation: aparecer 0.7s ease;
+}
+
+#container {
+  animation: aparecer 0.9s ease;
+}
+
+/* =============== TOAST =============== */
+
+#toast {
+  position: fixed;
+  top: 25px;
+  left: 50%;
+  transform: translate(-50%, -20px);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 380px;
+  max-width: calc(100% - 30px);
+  padding: 18px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0.3s ease;
+}
+
+#toast.ativo {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+#toast-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  color: white;
+  background-color: #28a745;
+  border-radius: 50%;
+}
+
+#toast-conteudo {
+  flex: 1;
+}
+
+#toast-titulo {
+  display: block;
+  margin-bottom: 4px;
+  color: #222;
+  font-size: 15px;
+}
+
+#toast-mensagem {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+#toast-fechar {
+  align-self: flex-start;
+  border: none;
+  background: none;
+  color: #888;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+#toast-progresso {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background-color: #28a745;
+  border-radius: 0 0 10px 10px;
+}
+
+#toast.ativo #toast-progresso {
+  animation: diminuir 4.5s linear forwards;
+}
+
+@keyframes diminuir {
+  from {
+    width: 100%;
+  }
+
+  to {
+    width: 0;
+  }
+}

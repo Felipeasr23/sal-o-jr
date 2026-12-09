@@ -1,0 +1,407 @@
+/*=============== FONTES ===============*/
+
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;700&family=Montserrat:ital,wght@0,100..900;1,0..900&display=swap");
+
+/*=============== CONFIGURAÇÕES GERAIS ===============*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  background-color: #151515;
+  font-family: "Montserrat", sans-serif;
+}
+
+/*=============== PLANO DE FUNDO ===============*/
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -5%;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("/frontend/Imagens/home-bg.png");
+
+  background-position: center 20%;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  animation: zoomOut 8s ease-out forwards;
+}
+
+/*=============== NAVEGAÇÃO ===============*/
+
+#topo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 90px;
+  gap: 80px;
+
+  font-size: 20px;
+  color: white;
+}
+
+#topo a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+#topo a:hover {
+  color: #bc922c;
+  transform: translateY(-2px);
+}
+
+/*=============== BOTÃO DE CONTATO ===============*/
+
+#topo #contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 170px;
+  height: 50px;
+
+  color: black;
+  background-color: #bc922c;
+  border-radius: 8px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+#topo #contact:hover {
+  background-color: #d4a537;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(188, 146, 44, 0.4);
+}
+
+/*=============== CONTAINER E LOGOTIPOS ===============*/
+
+#container {
+  width: 1400px;
+  margin: 0 auto;
+}
+
+#logo1 {
+  margin-right: 70px;
+  align-items: center;
+}
+
+#logo2 {
+  width: 70px;
+  height: 70px;
+}
+
+#logo4 {
+  width: 130px;
+  height: 130px;
+
+  opacity: 0;
+  transform: scale(0.3);
+
+  animation: logoEntrada 0.5s ease-out 0.8s forwards;
+}
+
+/*=============== CONTEÚDO PRINCIPAL ===============*/
+
+#centro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 600px;
+  gap: 30px;
+}
+
+#centro h1 {
+  width: 800px;
+
+  color: white;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 70px;
+  text-align: center;
+}
+
+#centro p {
+  width: 730px;
+
+  color: white;
+  font-size: 22px;
+  text-align: center;
+}
+
+/*=============== BOTÃO DE AGENDAMENTO ===============*/
+
+#centro a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 230px;
+  height: 50px;
+
+  margin-top: 20px;
+
+  color: black;
+  background-color: #bc922c;
+  border-radius: 8px;
+
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+#centro a:hover {
+  background-color: #d4a537;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(188, 146, 44, 0.5);
+}
+
+/*=============== ANIMAÇÕES ===============*/
+
+@keyframes zoomOut {
+  from {
+    transform: scale(1.08);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes logoEntrada {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+#centro h1,
+#centro p,
+#centro a {
+  opacity: 0;
+  transform: translateY(35px);
+
+  animation: conteudoEntrada 0.8s ease-out 1.3s forwards;
+}
+
+@keyframes conteudoEntrada {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*=============== RESPONSIVIDADE ===============*/
+
+/* TABLETS E NOTEBOOKS MENORES */
+
+@media (max-width: 1024px) {
+  #topo {
+    height: auto;
+    min-height: 90px;
+    padding: 15px 25px;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  #logo1 {
+    margin-right: 15px;
+  }
+
+  #topo a {
+    font-size: 16px;
+  }
+
+  #topo #contact {
+    width: 140px;
+    height: 45px;
+  }
+
+  #container {
+    width: 100%;
+    padding: 0 30px;
+  }
+
+  #centro {
+    min-height: 600px;
+    height: auto;
+    padding: 50px 0;
+  }
+
+  #centro h1 {
+    width: 100%;
+    max-width: 800px;
+    font-size: 56px;
+  }
+
+  #centro p {
+    width: 100%;
+    max-width: 730px;
+    font-size: 19px;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 767px) {
+  #topo {
+    padding: 15px 18px;
+    gap: 18px 22px;
+  }
+
+  #logo1 {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  #logo2 {
+    width: 60px;
+    height: 60px;
+  }
+
+  #topo a {
+    font-size: 14px;
+  }
+
+  #topo #contact {
+    width: 115px;
+    height: 40px;
+  }
+
+  #container {
+    padding: 0 20px;
+  }
+
+  #centro {
+    min-height: 550px;
+    gap: 25px;
+    padding: 45px 0;
+  }
+
+  #logo4 {
+    width: 110px;
+    height: 110px;
+  }
+
+  #centro h1 {
+    max-width: 550px;
+    font-size: 42px;
+  }
+
+  #centro p {
+    max-width: 500px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  #centro a {
+    width: 210px;
+    height: 48px;
+    font-size: 15px;
+  }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+  #topo {
+    gap: 15px 18px;
+    padding: 15px 12px;
+  }
+
+  #topo a {
+    font-size: 13px;
+  }
+
+  #topo #contact {
+    width: 100px;
+    height: 38px;
+  }
+
+  #container {
+    padding: 0 16px;
+  }
+
+  #centro {
+    min-height: 500px;
+    gap: 22px;
+  }
+
+  #logo4 {
+    width: 95px;
+    height: 95px;
+  }
+
+  #centro h1 {
+    font-size: 34px;
+  }
+
+  #centro p {
+    font-size: 14px;
+  }
+
+  #centro a {
+    width: 190px;
+    height: 45px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salão JR | Seu estilo, nossa tradição</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="agendamento.css" />
+  </head>
+  <body>
+    <!-- Cabeçalho e navegação -->
+    <div id="topo">
+      <div id="logo1">
+        <img
+          src="/frontend/Imagens/logo-salao.png"
+          alt="Logo do Salão JR"
+          id="logo2"
+        />
+      </div>
+
+      <a href="home.html">Início</a>
+      <a href="about.html">Sobre</a>
+      <a href="works.html">Galeria</a>
+      <a href="services.html">Serviços</a>
+      <a href="experts.html">Profissional</a>
+      <a href="agendamento.html" id="agendamento">Agendamento</a>
+      <a href="contact.html" id="contact">Contato</a>
+    </div>
+
+    <!-- BANNER DE APRESENTAÇÃO -->
+    <section id="banner-agendamento">
+      <span>SALÃO JR</span>
+
+      <h1>Agendamento</h1>
+
+      <p>
+        Agende seu horário e cuide de você com quem entende de beleza e
+        bem-estar.
+      </p>
+    </section>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="container">
+      <!-- INFORMAÇÕES -->
+      <section id="informacoes">
+        <span class="subtitulo">SEU MOMENTO É AGORA</span>
+
+        <h2>
+          Beleza, autoestima<br />
+          e bem-estar em um só lugar.
+        </h2>
+
+        <p class="descricao">
+          Agende seu horário de forma rápida e prática. Nossa equipe está pronta
+          para te atender e proporcionar a melhor experiência.
+        </p>
+
+        <div class="beneficio">
+          <div class="icone">
+            <i class="fa-regular fa-calendar-days"></i>
+          </div>
+
+          <div>
+            <h3>Agendamento Fácil</h3>
+            <p>
+              Escolha o serviço, o profissional e o melhor horário para você.
+            </p>
+          </div>
+        </div>
+
+        <div class="beneficio">
+          <div class="icone">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+
+          <div>
+            <h3>Atendimento de Qualidade</h3>
+            <p>Profissionais experientes e preparados para te atender.</p>
+          </div>
+        </div>
+
+        <div class="beneficio">
+          <div class="icone">
+            <i class="fa-regular fa-star"></i>
+          </div>
+
+          <div>
+            <h3>Sua Satisfação é a Nossa Prioridade</h3>
+            <p>
+              Aqui, cada detalhe é pensado para você se sentir ainda mais
+              especial.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULÁRIO -->
+      <section id="formulario">
+        <h2>Faça seu agendamento</h2>
+
+        <p class="introducao">
+          Preencha os dados abaixo e escolha o melhor horário para o seu
+          atendimento.
+        </p>
+
+        <form id="form-agendamento">
+          <label class="campo">
+            <i class="fa-regular fa-user"></i>
+            <input
+              type="text"
+              name="nome"
+              placeholder="Nome completo"
+              required
+            />
+          </label>
+
+          <label class="campo">
+            <i class="fa-solid fa-phone"></i>
+            <input
+              type="tel"
+              name="telefone"
+              placeholder="Telefone / WhatsApp"
+              required
+            />
+          </label>
+
+          <label class="campo">
+            <i class="fa-solid fa-scissors"></i>
+
+            <select name="servico" required>
+              <option value="" disabled selected>Selecione o serviço</option>
+              <option value="corte">Corte</option>
+              <option value="barba">Barba</option>
+              <option value="corte-barba">Corte + Barba</option>
+              <option value="pezinho">Pezinho</option>
+              <option value="luzes">Luzes</option>
+              <option value="relaxamento">Relaxamento</option>
+            </select>
+          </label>
+
+          <label class="campo">
+            <i class="fa-regular fa-calendar"></i>
+            <input type="date" name="data" required />
+          </label>
+
+          <label class="campo">
+            <i class="fa-regular fa-clock"></i>
+
+            <select name="horario" required>
+              <option value="" disabled selected>
+                Selecione uma data primeiro
+              </option>
+            </select>
+          </label>
+
+          <label class="campo campo-observacoes">
+            <i class="fa-regular fa-comment-dots"></i>
+            <textarea
+              name="observacoes"
+              placeholder="Observações (opcional)"
+            ></textarea>
+          </label>
+
+          <button type="submit" id="botao-agendar">Agendar</button>
+        </form>
+      </section>
+    </main>
+    <div id="toast" role="status" aria-live="polite">
+      <div id="toast-icone">
+        <i class="fa-solid fa-check"></i>
+      </div>
+
+      <div id="toast-conteudo">
+        <strong id="toast-titulo">Sucesso!</strong>
+        <p id="toast-mensagem"></p>
+      </div>
+
+      <button id="toast-fechar" type="button" aria-label="Fechar">
+        &times;
+      </button>
+
+      <div id="toast-progresso"></div>
+    </div>
+
+    <script src="agendamento.js"></script>
+  </body>
+</html>

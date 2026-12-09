@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- CONFIGURAÇÕES DO DOCUMENTO -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Salão JR | Administradores</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italianno&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ÍCONES -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- FOLHAS DE ESTILO -->
+    <link rel="stylesheet" href="painel.css" />
+    <link rel="stylesheet" href="administradores.css" />
+  </head>
+
+  <body>
+    <!-- BARRA LATERAL -->
+    <aside class="barra-lateral">
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="/frontend/Imagens/logo-salao.png" alt="Logo Salão JR" />
+        <h2>Salão <span>JR</span></h2>
+      </div>
+
+      <!-- NAVEGAÇÃO -->
+      <nav class="menu-lateral">
+        <a href="painel.html" class="item-menu">
+          <i class="ph ph-house"></i>
+          <span>Painel</span>
+        </a>
+
+        <a href="agendamentos.html" class="item-menu">
+          <i class="ph ph-calendar-blank"></i>
+          <span>Agendamentos</span>
+        </a>
+
+        <a href="servicos.html" class="item-menu">
+          <i class="ph ph-scissors"></i>
+          <span>Serviços</span>
+        </a>
+
+        <a href="administradores.html" class="item-menu ativo">
+          <i class="ph ph-users"></i>
+          <span>Administradores</span>
+        </a>
+      </nav>
+
+      <!-- BOTÃO DE SAÍDA -->
+      <button class="botao-sair" id="botao-sair">
+        <i class="ph ph-sign-out"></i>
+        <span>Sair</span>
+      </button>
+
+      <!-- FRASE LATERAL -->
+      <div class="frase-lateral">
+        <p>Beleza, cuidado<br />e autoestima!</p>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo-principal">
+      <!-- CABEÇALHO -->
+      <header class="cabecalho">
+        <button
+          class="botao-menu"
+          aria-label="Abrir ou fechar menu"
+          aria-expanded="true"
+        >
+          <i class="ph ph-list"></i>
+        </button>
+
+        <div class="cabecalho-identificacao">
+          <i class="ph ph-user-circle"></i>
+          <span id="nome-admin">Olá, admin!</span>
+        </div>
+      </header>
+
+      <!-- ÁREA DE ADMINISTRADORES -->
+      <section class="dashboard">
+        <!-- TÍTULO DA PÁGINA -->
+        <div class="titulo-pagina">
+          <h1>
+            <i class="ph ph-users"></i>
+            Administradores
+          </h1>
+
+          <p>Gerencie os acessos ao painel administrativo</p>
+        </div>
+
+        <!-- LISTA E GERENCIAMENTO DE ADMINISTRADORES -->
+        <section class="secao-administradores">
+          <div class="cabecalho-administradores">
+            <div>
+              <h2>Administradores cadastrados</h2>
+              <p>Visualize e gerencie os usuários do sistema.</p>
+            </div>
+
+            <button id="botao-novo-administrador">
+              <i class="ph ph-plus"></i>
+              Novo administrador
+            </button>
+          </div>
+
+          <!-- LISTAGEM DINÂMICA -->
+          <div id="lista-administradores" class="lista-administradores">
+            <p class="mensagem-carregamento">Carregando administradores...</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- MODAL DE CADASTRO E EDIÇÃO -->
+    <div id="modal-administrador" class="modal">
+      <div class="modal-conteudo">
+        <!-- CABEÇALHO DO MODAL -->
+        <div class="modal-cabecalho">
+          <h2 id="titulo-modal-administrador">Novo administrador</h2>
+
+          <button
+            type="button"
+            id="fechar-modal-administrador"
+            class="fechar-modal"
+            aria-label="Fechar modal"
+          >
+            &times;
+          </button>
+        </div>
+
+        <!-- FORMULÁRIO -->
+        <form id="form-administrador">
+          <input type="hidden" id="id-administrador" />
+
+          <div class="modal-corpo">
+            <!-- CAMPO DE USUÁRIO -->
+            <div class="campo-formulario">
+              <label for="usuario-administrador"> Nome de usuário </label>
+
+              <input
+                type="text"
+                id="usuario-administrador"
+                placeholder="Ex.: joao.silva"
+                minlength="3"
+                maxlength="50"
+                required
+              />
+
+              <small> O usuário deve ter entre 3 e 50 caracteres. </small>
+            </div>
+
+            <!-- CAMPO DE SENHA -->
+            <div class="campo-formulario">
+              <label for="senha-administrador"> Senha </label>
+
+              <input
+                type="password"
+                id="senha-administrador"
+                placeholder="Digite uma senha"
+                minlength="8"
+                autocomplete="new-password"
+              />
+
+              <small id="ajuda-senha-administrador">
+                A senha deve ter pelo menos 8 caracteres.
+              </small>
+            </div>
+          </div>
+
+          <!-- BOTÕES DO MODAL -->
+          <div class="modal-acoes">
+            <button
+              type="button"
+              id="cancelar-modal-administrador"
+              class="botao-cancelar-modal"
+            >
+              Cancelar
+            </button>
+
+            <button
+              type="submit"
+              id="botao-salvar-administrador"
+              class="botao-salvar-agendamento"
+            >
+              <i class="ph ph-check"></i>
+              Salvar administrador
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="administradores.js"></script>
+  </body>
+</html>

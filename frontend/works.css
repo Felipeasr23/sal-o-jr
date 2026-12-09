@@ -1,0 +1,382 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+}
+
+/* =========================================
+   GOOGLE FONTS
+========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;700&family=Montserrat:ital,wght@0,100..900;1,1..900&display=swap");
+
+@import url("https://googleapis.com");
+
+@import url("https://fonts.googleapis.com/css2?family=Caacupe+One&family=Roboto:ital,wght@0,100..900;1,1..900&family=Syne:wght@400..800&display=swap");
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f4eedc;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+/* =========================================
+   CABEÇALHO E NAVEGAÇÃO
+========================================= */
+
+#topo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90px;
+  gap: 80px;
+  font-size: 20px;
+  color: #333;
+  background-color: white;
+}
+
+#topo a {
+  color: #333;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  justify-content: center;
+  position: relative;
+
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+#topo a:hover {
+  color: #bc922c;
+  transform: translateY(-2px);
+}
+
+#topo #contact {
+  color: black;
+  height: 50px;
+  width: 170px;
+  background-color: #bc922c;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+#topo #contact:hover {
+  background-color: #d4a537;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(188, 146, 44, 0.4);
+}
+
+/* =========================================
+   ESTRUTURA E LOGO
+========================================= */
+
+#container {
+  margin: 0 auto;
+  width: 1400px;
+}
+
+#logo1 {
+  margin-right: 70px;
+  align-items: center;
+}
+
+#logo2 {
+  width: 70px;
+  height: 70px;
+}
+
+/* =========================================
+   CONTEÚDO DA GALERIA
+========================================= */
+
+#juntos {
+  display: flex;
+  width: 1300px;
+  height: 600px;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+#text {
+  width: 300px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+}
+
+h1 {
+  font-size: 45px;
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+/* =========================================
+   CARROSSEL
+========================================= */
+
+.carousel-viewport {
+  width: 680px;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease;
+}
+
+.carousel-slide {
+  flex: 0 0 300px;
+  height: 400px;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+/* =========================================
+   ANIMAÇÕES
+========================================= */
+
+#text h1,
+#text p,
+#carousel-counter,
+#text .carousel-controls button,
+.carousel-viewport {
+  opacity: 0;
+  transform: translateY(35px);
+  animation: entradaSuave 0.7s ease-out forwards;
+}
+
+#text h1 {
+  animation-delay: 0.5s;
+}
+
+.carousel-viewport {
+  animation-delay: 0.7s;
+}
+
+#text p {
+  animation-delay: 1s;
+}
+
+#carousel-counter {
+  animation-delay: 1.5s;
+}
+
+#text .carousel-controls button {
+  animation-delay: 1.9s;
+}
+
+@keyframes entradaSuave {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+/* TABLETS E NOTEBOOKS MENORES */
+
+@media (max-width: 1024px) {
+  #topo {
+    height: auto;
+    min-height: 90px;
+    padding: 15px 25px;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  #logo1 {
+    margin-right: 15px;
+  }
+
+  #topo a {
+    font-size: 16px;
+  }
+
+  #topo #contact {
+    width: 140px;
+    height: 45px;
+  }
+
+  #container {
+    width: 100%;
+    padding: 0 30px;
+  }
+
+  #juntos {
+    width: 100%;
+    height: auto;
+    min-height: 600px;
+    flex-direction: column;
+    gap: 35px;
+    padding: 45px 0;
+  }
+
+  #text {
+    width: 100%;
+    max-width: 680px;
+    height: auto;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .carousel-viewport {
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .carousel-slide {
+    height: 360px;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 767px) {
+  #topo {
+    padding: 15px 18px;
+    gap: 18px 22px;
+  }
+
+  #logo1 {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  #logo2 {
+    width: 60px;
+    height: 60px;
+  }
+
+  #topo a {
+    font-size: 14px;
+  }
+
+  #topo #contact {
+    width: 115px;
+    height: 40px;
+  }
+
+  #container {
+    padding: 0 20px;
+  }
+
+  #juntos {
+    gap: 30px;
+    padding: 35px 0;
+  }
+
+  #text {
+    gap: 18px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  .carousel-viewport {
+    width: 100%;
+  }
+
+  .carousel-slide {
+    flex: 0 0 min(300px, 100%);
+    height: 340px;
+  }
+
+  .carousel-track {
+    gap: 15px;
+  }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px) {
+  #topo {
+    gap: 15px 18px;
+    padding: 15px 12px;
+  }
+
+  #topo a {
+    font-size: 13px;
+  }
+
+  #topo #contact {
+    width: 100px;
+    height: 38px;
+  }
+
+  #container {
+    padding: 0 16px;
+  }
+
+  #juntos {
+    gap: 25px;
+    padding: 30px 0;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .carousel-slide {
+    height: 300px;
+  }
+
+  .carousel-track {
+    gap: 12px;
+  }
+}

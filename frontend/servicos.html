@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Salão JR | Serviços</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italianno&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Ícones -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="painel.css" />
+    <link rel="stylesheet" href="servicos.css" />
+  </head>
+
+  <body>
+    <!-- BARRA LATERAL -->
+    <aside class="barra-lateral">
+      <div class="logo">
+        <img src="/frontend/Imagens/logo-salao.png" alt="Logo Salão JR" />
+        <h2>Salão <span>JR</span></h2>
+      </div>
+
+      <nav class="menu-lateral">
+        <a href="painel.html" class="item-menu">
+          <i class="ph ph-house"></i>
+          <span>Painel</span>
+        </a>
+
+        <a href="agendamentos.html" class="item-menu">
+          <i class="ph ph-calendar-blank"></i>
+          <span>Agendamentos</span>
+        </a>
+
+        <a href="servicos.html" class="item-menu ativo">
+          <i class="ph ph-scissors"></i>
+          <span>Serviços</span>
+        </a>
+
+        <a href="administradores.html" class="item-menu">
+          <i class="ph ph-users"></i>
+          <span>Administradores</span>
+        </a>
+      </nav>
+
+      <button class="botao-sair" id="botao-sair">
+        <i class="ph ph-sign-out"></i>
+        <span>Sair</span>
+      </button>
+
+      <div class="frase-lateral">
+        <p>Beleza, cuidado<br />e autoestima!</p>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo-principal">
+      <!-- CABEÇALHO -->
+      <header class="cabecalho">
+        <button
+          class="botao-menu"
+          aria-label="Abrir ou fechar menu"
+          aria-expanded="true"
+        >
+          <i class="ph ph-list"></i>
+        </button>
+
+        <div class="cabecalho-identificacao">
+          <i class="ph ph-user-circle"></i>
+          <span id="nome-admin">Olá, admin!</span>
+        </div>
+      </header>
+
+      <!-- ÁREA DE SERVIÇOS -->
+      <section class="dashboard">
+        <div class="titulo-pagina">
+          <h1>
+            <i class="ph ph-scissors"></i>
+            Serviços
+          </h1>
+
+          <p>Gerencie os serviços oferecidos pelo salão</p>
+        </div>
+
+        <section class="secao-servicos">
+          <div class="cabecalho-servicos">
+            <div>
+              <h2>Serviços cadastrados</h2>
+              <p>Visualize e gerencie os serviços do Salão JR.</p>
+            </div>
+
+            <button id="botao-novo-servico">
+              <i class="ph ph-plus"></i>
+              Novo serviço
+            </button>
+          </div>
+
+          <div id="lista-servicos" class="lista-servicos">
+            <p class="mensagem-carregamento">Carregando serviços...</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- MODAL DE CADASTRO E EDIÇÃO DE SERVIÇOS -->
+      <div id="modal-servico" class="modal">
+        <div class="modal-conteudo">
+          <div class="modal-cabecalho">
+            <h2 id="titulo-modal-servico">Novo Serviço</h2>
+
+            <button
+              type="button"
+              id="fechar-modal-servico"
+              class="fechar-modal"
+              aria-label="Fechar modal"
+            >
+              &times;
+            </button>
+          </div>
+
+          <form id="form-servico">
+            <input type="hidden" id="id-servico" />
+
+            <div class="modal-corpo">
+              <div class="campo-formulario">
+                <label for="nome-servico">Nome do serviço</label>
+                <input
+                  type="text"
+                  id="nome-servico"
+                  placeholder="Ex.: Corte masculino"
+                  required
+                />
+              </div>
+
+              <div class="campo-formulario">
+                <label for="codigo-servico">Código do serviço</label>
+                <input
+                  type="text"
+                  id="codigo-servico"
+                  placeholder="Ex.: corte-masculino"
+                  required
+                />
+                <small>Identificador único utilizado pelo sistema.</small>
+              </div>
+
+              <div class="campos-linha">
+                <div class="campo-formulario">
+                  <label for="preco-servico">Preço (R$)</label>
+                  <input
+                    type="number"
+                    id="preco-servico"
+                    placeholder="30.00"
+                    min="0"
+                    step="0.01"
+                    required
+                  />
+                </div>
+
+                <div class="campo-formulario">
+                  <label for="duracao-servico">Duração (minutos)</label>
+                  <input
+                    type="number"
+                    id="duracao-servico"
+                    placeholder="30"
+                    min="5"
+                    step="5"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-acoes">
+              <button
+                type="button"
+                id="cancelar-modal-servico"
+                class="botao-cancelar-modal"
+              >
+                Cancelar
+              </button>
+
+              <button
+                type="submit"
+                id="botao-salvar-servico"
+                class="botao-salvar-agendamento"
+              >
+                <i class="ph ph-check"></i>
+                Salvar Serviço
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="servicos.js"></script>
+  </body>
+</html>
